@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Pedro NS | Videomaker, Storymaker e Social Media</title>
+  <meta name="description" content="Pedro NS é videomaker, storymaker e social media em Recife. Vídeo, narrativa e estratégia de conteúdo para marcas que precisam ser vistas.">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta name="author" content="Pedro NS">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Pedro NS | Videomaker, Storymaker e Social Media">
+  <meta property="og:description" content="Seu negócio não é ruim. Talvez ele só não tenha sido visto. Vídeo, narrativa e conteúdo — Recife, PE.">
+  <meta property="og:image" content="assets/og.jpg">
+  <meta property="og:site_name" content="Pedro NS">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pedro NS | Videomaker, Storymaker e Social Media">
+  <meta name="twitter:description" content="Vídeo, narrativa e conteúdo — Recife, PE.">
+  <meta name="twitter:image" content="assets/og.jpg">
+
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="preload" as="image" href="assets/pedro.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <img src="assets/logo.png" alt="" width="656" height="356" class="preloader__logo">
+      <span class="preloader__rec"><i></i>REC</span>
+    </div>
+  </div>
+
+  <div class="cursor" id="cursor" aria-hidden="true"><span class="cursor__label"></span></div>
+
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#inicio" class="brand" aria-label="Pedro NS — início">
+        <img src="assets/logo.png" alt="Logo Pedro NS" width="656" height="356" class="brand__mark">
+        <span class="brand__name">PEDRO<b>NS</b></span>
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <ul class="nav__list">
+          <li><a href="#inicio" class="nav__link">Início</a></li>
+          <li><a href="#sobre" class="nav__link">Sobre</a></li>
+          <li><a href="#servicos" class="nav__link">Serviços</a></li>
+          <li><a href="#trabalhos" class="nav__link">Trabalhos</a></li>
+          <li><a href="#contato" class="nav__link nav__link--cta">Contato</a></li>
+        </ul>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mmenu" id="mobileMenu" aria-hidden="true">
+    <div class="mmenu__bg"></div>
+    <div class="mmenu__inner">
+      <span class="mmenu__label">Menu — Pedro NS</span>
+      <nav aria-label="Menu mobile">
+        <ul class="mmenu__list">
+          <li><a href="#inicio" class="mmenu__link"><small>01</small>Início</a></li>
+          <li><a href="#sobre" class="mmenu__link"><small>02</small>Sobre</a></li>
+          <li><a href="#servicos" class="mmenu__link"><small>03</small>Serviços</a></li>
+          <li><a href="#trabalhos" class="mmenu__link"><small>04</small>Trabalhos</a></li>
+          <li><a href="#contato" class="mmenu__link"><small>05</small>Contato</a></li>
+        </ul>
+      </nav>
+      <div class="mmenu__foot">
+        <a class="mmenu__ig" data-instagram-link href="#" target="_blank" rel="noopener">Instagram ↗</a>
+        <span>Recife, PE</span>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio" aria-label="Apresentação">
+      <div class="hero__grid">
+
+        <div class="hero__meta">
+          <span class="tag tag--rec"><i></i>REC</span>
+          <span class="tag">RECIFE, PE</span>
+          <span class="tag tag--time" data-clock>00:00:00</span>
+        </div>
+
+        <div class="hero__title">
+          <span class="hero__kicker"><span class="star star--sm"></span>Videomaker · Storymaker · Social Media</span>
+          <h1 class="hero__name">
+            <span class="line"><span>PEDRO</span></span>
+            <span class="line"><span>NS<i class="hero__dot"></i></span></span>
+          </h1>
+        </div>
+
+        <figure class="hero__figure">
+          <div class="hero__mask">
+            <img src="assets/pedro.jpg" alt="Pedro NS de óculos escuros tomando café" width="670" height="970" fetchpriority="high" decoding="async" class="hero__img" data-parallax="0.12">
+          </div>
+          <img src="assets/logo.png" alt="" width="656" height="356" class="hero__sticker" aria-hidden="true">
+          <span class="hero__frame hero__frame--tl"></span>
+          <span class="hero__frame hero__frame--br"></span>
+          <figcaption class="hero__caption"><span>FIG. 01</span><span>Pedro NS</span></figcaption>
+          <span class="hero__pill">SEU NEGÓCIO<br>NÃO É RUIM.</span>
+        </figure>
+
+        <div class="hero__copy">
+          <p class="hero__headline">
+            <span class="reveal">Seu negócio não é ruim.</span>
+            <span class="reveal"><em>Talvez ele só não</em></span>
+            <span class="reveal"><em>tenha sido visto.</em></span>
+          </p>
+          <p class="hero__sub">Vídeo, narrativa e conteúdo pensados para dar à sua marca o que ela ainda não tem: presença.</p>
+          <div class="hero__actions">
+            <a href="#trabalhos" class="btn btn--paper" data-cursor="VIEW">Ver trabalhos</a>
+            <a href="#contato" class="btn btn--ghost" data-cursor="LET'S TALK">Vamos criar? →</a>
+          </div>
+        </div>
+
+        <a href="#sobre" class="scroll-hint" aria-label="Rolar para explorar">
+          <span>SCROLL TO EXPLORE</span>
+          <i></i>
+        </a>
+
+        <div class="hero__services" aria-hidden="true">
+          <span>01 — VIDEOMAKER</span>
+          <span>02 — STORYMAKER</span>
+          <span>03 — SOCIAL MEDIA</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Videomaker</span><span class="star"></span>
+        <span>Storymaker</span><span class="star"></span>
+        <span>Social Media</span><span class="star"></span>
+        <span>Recife, PE</span><span class="star"></span>
+        <span>Videomaker</span><span class="star"></span>
+        <span>Storymaker</span><span class="star"></span>
+        <span>Social Media</span><span class="star"></span>
+        <span>Recife, PE</span><span class="star"></span>
+      </div>
+    </div>
+
+    <!-- ============ SOBRE ============ -->
+    <section class="about" id="sobre">
+      <div class="container">
+        <header class="sec-head">
+          <span class="sec-num">01 / SOBRE</span>
+          <span class="sec-tag">WHO I AM</span>
+        </header>
+
+        <div class="about__grid">
+          <h2 class="about__title">
+            <span class="reveal">QUEM É</span>
+            <span class="reveal">PEDRO <em>NS</em>?</span>
+          </h2>
+
+          <div class="about__body">
+            <p class="about__lead reveal">Vídeo não é apertar REC. É decidir o que merece ser visto — e como.</p>
+            <p class="reveal">Eu não acredito em conteúdo feito para preencher feed. Cada imagem precisa comunicar alguma coisa. Cada vídeo precisa ter um motivo para existir. O que eu faço é transformar o que a sua marca já é em algo que as pessoas conseguem sentir na tela.</p>
+            <p class="reveal">Videomaker, storymaker e social media — três lados da mesma ideia: fazer o seu negócio ser percebido do jeito certo.</p>
+
+            <ul class="about__list" aria-label="O que Pedro cria">
+              <li>Conexão</li>
+              <li>Narrativa</li>
+              <li>Percepção</li>
+              <li>Posicionamento</li>
+              <li>Conteúdo</li>
+              <li>Experiência</li>
+            </ul>
+          </div>
+
+          <aside class="about__aside">
+            <div class="about__card">
+              <img src="assets/logo.png" alt="Logo Pedro NS" width="656" height="356" loading="lazy" decoding="async">
+              <span class="about__card-foot"><span>MADE IN RECIFE</span><span class="star star--sm"></span></span>
+            </div>
+            <span class="vline" aria-hidden="true"></span>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVIÇOS ============ -->
+    <section class="services" id="servicos">
+      <div class="container">
+        <header class="sec-head sec-head--light">
+          <span class="sec-num">02 / SERVIÇOS</span>
+          <span class="sec-tag">WHAT I DO</span>
+        </header>
+        <h2 class="services__title reveal">O QUE EU <em>FAÇO</em></h2>
+        <div class="services__list" id="servicesList"></div>
+      </div>
+    </section>
+
+    <!-- ============ TRABALHOS ============ -->
+    <section class="works" id="trabalhos">
+      <div class="container">
+        <header class="sec-head">
+          <span class="sec-num">03 / TRABALHOS</span>
+          <span class="sec-tag">SELECTED WORKS</span>
+        </header>
+        <div class="works__head">
+          <h2 class="works__title reveal">SELECTED<br><em>WORKS</em></h2>
+          <p class="works__intro reveal">Uma seleção do que passou pela lente. Toque em um projeto para ver.</p>
+        </div>
+        <div class="works__grid" id="worksGrid"></div>
+      </div>
+    </section>
+
+    <!-- ============ FILME ============ -->
+    <section class="film" aria-label="Frase">
+      <div class="film__bars film__bars--top" aria-hidden="true"></div>
+      <div class="film__inner">
+        <span class="film__meta"><span>TC 00:00:24:12</span><span class="star star--sm"></span><span>24 FPS</span></span>
+        <p class="film__quote">
+          <span class="film__word">ALGO</span>
+          <span class="film__word">SÓ</span>
+          <span class="film__word">É</span>
+          <span class="film__word">VALORIZADO</span>
+          <span class="film__word film__word--yellow">QUANDO</span>
+          <span class="film__word film__word--yellow">É</span>
+          <span class="film__word film__word--yellow">VISTO.</span>
+        </p>
+        <span class="film__corner film__corner--tl" aria-hidden="true"></span>
+        <span class="film__corner film__corner--tr" aria-hidden="true"></span>
+        <span class="film__corner film__corner--bl" aria-hidden="true"></span>
+        <span class="film__corner film__corner--br" aria-hidden="true"></span>
+      </div>
+      <div class="film__bars film__bars--bottom" aria-hidden="true"></div>
+    </section>
+
+    <!-- ============ PROCESSO ============ -->
+    <section class="process" id="processo">
+      <div class="container">
+        <header class="sec-head">
+          <span class="sec-num">04 / PROCESSO</span>
+          <span class="sec-tag">HOW WE CREATE</span>
+        </header>
+        <h2 class="process__title reveal">COMO A GENTE <em>CRIA?</em></h2>
+
+        <ol class="process__list">
+          <li class="process__step">
+            <span class="process__n">01</span>
+            <div>
+              <h3>IDEIA</h3>
+              <p>Entender o objetivo antes de qualquer câmera ligar. O que precisa ser dito — e para quem.</p>
+            </div>
+          </li>
+          <li class="process__step">
+            <span class="process__n">02</span>
+            <div>
+              <h3>ESTRATÉGIA</h3>
+              <p>Pensar antes de gravar. Formato, tom, ritmo e onde esse conteúdo vai viver.</p>
+            </div>
+          </li>
+          <li class="process__step">
+            <span class="process__n">03</span>
+            <div>
+              <h3>PRODUÇÃO</h3>
+              <p>Transformar conceito em imagem. Captação, direção e edição com intenção.</p>
+            </div>
+          </li>
+          <li class="process__step">
+            <span class="process__n">04</span>
+            <div>
+              <h3>ENTREGA</h3>
+              <p>Conteúdo pronto para comunicar — no tamanho certo, no lugar certo.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="cta" id="contato">
+      <div class="container">
+        <span class="sec-num sec-num--center">05 / CONTATO</span>
+        <h2 class="cta__title">
+          <span class="reveal">VAMOS</span>
+          <span class="reveal">CRIAR<i class="cta__q">?</i></span>
+        </h2>
+        <p class="cta__text reveal">Uma ideia pode virar conteúdo.<br><em>Um conteúdo pode virar conexão.</em></p>
+        <div class="cta__actions">
+          <a class="btn btn--yellow btn--lg" data-whatsapp-link href="#" target="_blank" rel="noopener" data-cursor="LET'S TALK">Fale com Pedro →</a>
+          <a class="btn btn--ghost btn--lg" data-instagram-link href="#" target="_blank" rel="noopener" data-cursor="↗">Instagram ↗</a>
+        </div>
+        <img src="assets/logo.png" alt="" width="656" height="356" loading="lazy" decoding="async" class="cta__logo" aria-hidden="true">
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <img src="assets/logo.png" alt="Logo Pedro NS" width="656" height="356" loading="lazy" decoding="async">
+          <p class="footer__who"><strong>PEDRO NS</strong><br>Videomaker • Storymaker • Social Media</p>
+          <p class="footer__loc">Recife, PE</p>
+        </div>
+
+        <div class="footer__col">
+          <span class="footer__label">Navegação</span>
+          <a href="#inicio">Início</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#servicos">Serviços</a>
+          <a href="#trabalhos">Trabalhos</a>
+        </div>
+
+        <div class="footer__col">
+          <span class="footer__label">Contato</span>
+          <a data-instagram-link href="#" target="_blank" rel="noopener" data-instagram-handle>@pedrons.t</a>
+          <a data-whatsapp-link href="#" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="#contato">Vamos criar?</a>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span class="footer__copy">© <span data-year></span> Pedro NS. Todos os direitos reservados.</span>
+
+        <a class="partner" data-partner-link href="#" target="_blank" rel="noopener" aria-label="Em parceria com Krow Mobile" title="Parceria criativa • Krow Mobile">
+          <span class="partner__txt"><span class="partner__pt">em parceria com</span><span class="partner__en">in partnership with</span></span>
+          <img src="assets/krow-mobile.png" alt="Krow Mobile" width="612" height="228" loading="lazy" decoding="async">
+          <span class="partner__hint">Parceria criativa • Krow Mobile</span>
+        </a>
+
+        <span class="footer__dev">Desenvolvido por <a href="https://instagram.com/riquelme.dev" target="_blank" rel="noopener">@riquelme.dev</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ MODAL ============ -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modalTitle">
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__panel">
+      <button class="modal__close" data-modal-close aria-label="Fechar">
+        <span>FECHAR</span><i></i>
+      </button>
+      <div class="modal__media" id="modalMedia"></div>
+      <div class="modal__info">
+        <span class="modal__meta" id="modalMeta"></span>
+        <h3 class="modal__title" id="modalTitle"></h3>
+        <p class="modal__desc" id="modalDesc"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
