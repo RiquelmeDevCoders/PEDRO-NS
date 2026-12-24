@@ -367,12 +367,12 @@ body.menu-open .brand__name b { color: var(--ink); }
 .footer__dev a:hover { color: var(--yellow); border-color: var(--yellow); }
 
 /* Krow — easter egg */
-.partner { position: relative; display: inline-flex; align-items: center; gap: .6rem; width: fit-content; opacity: .38; transition: opacity .5s; min-height: 2rem; }
-.partner:hover, .partner:focus-visible { opacity: .9; }
+.partner { position: relative; display: inline-flex; align-items: center; gap: .6rem; width: fit-content; opacity: .8; transition: opacity .5s; min-height: 2rem; }
+.partner:hover, .partner:focus-visible { opacity: 1; }
 .partner__txt { font-size: .625rem; letter-spacing: .18em; text-transform: uppercase; font-weight: 600; }
 .partner__pt { display: none; }
 .partner__en { display: inline; }
-.partner img { width: 3.6rem; height: auto; }
+.partner img { width: 5.5rem; height: auto; }
 .partner__hint { position: absolute; left: 0; top: 100%; margin-top: .35rem; font-size: .625rem; letter-spacing: .12em; white-space: nowrap; color: var(--yellow); opacity: 0; transform: translateY(-4px); transition: opacity .4s, transform .4s; pointer-events: none; }
 .partner:hover .partner__hint, .partner:focus-visible .partner__hint { opacity: 1; transform: none; }
 
@@ -548,4 +548,22 @@ body.modal-open { overflow: hidden; }
   .preloader { display: none; }
   .cursor { display: none !important; }
   body.has-cursor, body.has-cursor a, body.has-cursor button { cursor: auto; }
+}
+
+/* ---------- Parceria Krow Mobile ---------- */
+.krow { padding-bottom: var(--section); }
+.krow__card { display: grid; background: var(--yellow); color: var(--ink); border-radius: 1.5rem; overflow: hidden; }
+.krow__text { padding: 2rem 1.5rem 0; }
+.krow__num { display: block; font-size: .6875rem; letter-spacing: .2em; font-weight: 700; margin-bottom: 1.1rem; }
+.krow__title { font-family: var(--font-display); font-weight: 800; font-size: clamp(2.3rem, 9vw, 4.6rem); line-height: .95; letter-spacing: -.035em; }
+.krow__title em { display: block; letter-spacing: -.01em; line-height: 1.02; }
+.krow__lead { margin: 1.25rem 0 1.75rem; max-width: 42ch; font-size: 1.05rem; line-height: 1.5; font-weight: 500; }
+.krow__btn { background: var(--ink); color: var(--paper); }
+.krow__btn:hover { background: var(--paper); color: var(--ink); }
+.krow__rex { width: min(72%, 17rem); height: auto; margin: 1.5rem auto 0; }
+@media (max-width: 519px) { .krow__btn { width: 100%; } }
+@media (min-width: 820px) {
+  .krow__card { grid-template-columns: 1fr auto; align-items: end; }
+  .krow__text { padding: 3.5rem 0 3.5rem 3.5rem; align-self: center; }
+  .krow__rex { width: 21rem; margin: 2.5rem 2.5rem 0 1rem; }
 }

@@ -9,7 +9,7 @@ const CONFIG = {
   // Somente números, com DDI + DDD. Ex.: "5581999999999". Deixe "" para desativar o link.
   WHATSAPP_NUMBER: "5581983203353",
   whatsappMessage: "Oi, Pedro! Vi seu site e quero criar algo com você.",
-  partnerUrl: "https://instagram.com/krowmobile"   // link discreto da parceria (Krow Mobile)
+  partnerUrl: "https://instagram.com/krowmobile_"   // link discreto da parceria (Krow Mobile)
 };
 
 const SERVICES = [
